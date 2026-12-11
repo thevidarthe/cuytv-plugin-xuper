@@ -1,7 +1,7 @@
 const pluginId = "cuytv-plugin-xuper";
 const title = "Xuper TV";
 const mediaKind = "channel";
-const origins = new Set(["https://vivo.canaloncelive.tv","https://cdnlive.codev8.net","https://videos.canal56.com"]);
+const origins = new Set(["https://vivo.canaloncelive.tv","https://cdnlive.codev8.net","https://videos.canal56.com","https://dwamdstream104.akamaized.net"]);
 
 const normalize = value => value.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 function items(catalog) {

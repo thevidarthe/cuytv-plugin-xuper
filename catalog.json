@@ -29,6 +29,16 @@
         "TV en vivo"
       ],
       "videoUrl": "https://videos.canal56.com/directe/stream/index.m3u8"
+    },
+    {
+      "id": "dw-espanol",
+      "kind": "channel",
+      "title": "DW Español",
+      "credit": "Deutsche Welle",
+      "genres": [
+        "TV en vivo"
+      ],
+      "videoUrl": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8"
     }
   ]
 }
